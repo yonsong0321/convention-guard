@@ -1,0 +1,10 @@
+{
+  "extraKnownMarketplaces": {
+    "convention-guard": {
+      "source": { "source": "github", "repo": "yonsong0321/convention-guard" }
+    }
+  },
+  "enabledPlugins": {
+    "convention-guard@convention-guard": true
+  }
+}

@@ -1,0 +1,16 @@
+[tool.ruff]
+line-length = 100
+target-version = "py310"
+
+[tool.ruff.lint]
+# E/F: 기본 오류, N: 이름 규칙, B: 흔한 버그, S: 보안
+select = ["E", "F", "N", "B", "S"]
+
+[tool.ruff.lint.per-file-ignores]
+"**/tests/*" = ["S101"]
+# 실험 스크립트와 MCP 서버는 git·pytest·ruff를 고정된 인자로 실행한다.
+"docs/eval/*" = ["S603", "S607"]
+"plugin/mcp_server/*" = ["S603", "S607"]
+
+[tool.pytest.ini_options]
+testpaths = ["sample-project"]

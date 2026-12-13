@@ -1,0 +1,2 @@
+# Hook 런처는 bash가 실행하므로, Windows에서 clone해도 줄바꿈이 CRLF로 바뀌면 안 된다.
+*.sh text eol=lf

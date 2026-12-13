@@ -1,0 +1,7 @@
+{
+  "target": "sample-project",
+  "doc_rules": {
+    "enabled": true,
+    "model": "sonnet"
+  }
+}
